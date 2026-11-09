@@ -1416,7 +1416,7 @@ Therefore, at level 10, it grants <code>76</code> yen in total (<code>40 + [4 ×
 <td style="text-align: right;">1</td>
 </tr>
 <tr>
-<td style="text-align: left;">Rokie</td>
+<td style="text-align: left;">Rookie</td>
 <td style="text-align: right;">24</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">40</td>
@@ -1507,7 +1507,7 @@ Therefore, at level 10, it grants <code>76</code> yen in total (<code>40 + [4 ×
 </details>
 <div class="admonition danger">
 <p class="admonition-title">Danger</p>
-<p>Only Digimon with IDs below <code>32768</code> in <a href="../digimon_status/#000_digimon_status_datacsv">digimon_status.mbe</a> should be scanned. Otherwise, they will crash the game in the Convert screen. This happens because the game stores scan values as int16 instead of int32, causing IDs above 32767 to overflow.</p>
+<p>Only Digimon with IDs below <code>32768</code> in <a href="../digimon_status/#000_digimon_status_datacsv">digimon_status.mbe</a> should be scanned. Otherwise, they will crash the game in the Convert screen. This happens because the game stores scan values as int16 instead of int32, causing IDs above <code>32767</code> to overflow.</p>
 </div>
 <h2 id="001_encount_groupcsv">001_encount_group.csv</h2>
 <p>Controls the groups of enemies that spawn during a battle. The enemy in the first slot (<code>int32 2</code>) determines the model used by the wild spawn <a href="../field_battle_map/">field_battle_map.csv</a>. Even if the battle only has one enemy, it must have an entry in this CSV.  </p>
