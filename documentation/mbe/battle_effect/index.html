@@ -643,6 +643,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#001_battle_effect_replacecsv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        001_battle_effect_replace.csv
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1201,6 +1212,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#001_battle_effect_replacecsv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        001_battle_effect_replace.csv
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1340,6 +1362,18 @@ Higher values further increase the delay. For example, <code>100</code> adds a 3
 <ul>
 <li><strong>float 12</strong>: Unknown. Always <code>-1</code>.  </li>
 <li><strong>bool 13</strong>: Unknown.  </li>
+</ul>
+<h2 id="001_battle_effect_replacecsv">001_battle_effect_replace.csv</h2>
+<p>This CSV replaces battle effects for specific Digimon. For example, when Omnimon guards, the blue shield is replaced with an orange shield with the Crest of Courage.  </p>
+<figure>
+<p><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGzp7JXZgF_ATDTVBEyJIq9rri9ePATzpcI4OVb01FJq7GbjJ6xlkqoCNe7skuSR5YCbeHKcXM07lLFPxgwrd0zcaPMxMiuCtRIRBkvGYAfxARJ7a5lAiwVoqBVgzYD2qfll3XfwRaaNkneEl6G5jIj64IACgkLpmUjitECWiVx9TCHb4mwgzzdBHOesA/s1416/battle_effect_002.jpg"><img alt="Battle arena shown and hidden" loading="lazy" src="../../../assets/documentation/battle_effect_002.webp" width="350" /></a> </p>
+<figcaption></figcaption>
+</figure>
+<ul>
+<li><strong>int32 0</strong>: Unique effect replacement ID.  </li>
+<li><strong>int32 1</strong>: <a href="../digimon_status/#ids">Digimon ID</a>.  </li>
+<li><strong>int32 2</strong>: ID of the Effect to be replaced (e.g. <code>10014</code> = Blue shield).  </li>
+<li><strong>int32 4</strong>: ID of the replacement effect (e.g. <code>20883</code> = Orange shield).  </li>
 </ul>
 
 
